@@ -28,6 +28,7 @@ jobs:
           mkdir -p _site
           cp site/index.html _site/index.html
           cp -r logo _site/logo
+          cp -r site/fonts _site/fonts
           cp spinning-globe.js spinning-globe-3d.js spinning-globe-mini.js _site/
 
       - name: Cloudflare credentials check
